@@ -3,3 +3,4 @@
 - Basil
 - Mint
 - Thyme
+- Chives
