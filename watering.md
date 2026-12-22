@@ -1,5 +1,5 @@
 # Watering
 
 Basil: every morning
-Mint: once a week
+Mint: twice a week
 Thyme: every ten days
