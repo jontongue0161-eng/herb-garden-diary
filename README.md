@@ -3,4 +3,4 @@
 Notes on the herbs we grow on the kitchen windowsill.
 
 
-![Herbs on the kitchen windowsill](images/windowsill.png)
+[![Herbs on the kitchen windowsill](images/windowsill.png)](planting-list.md)
