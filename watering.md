@@ -2,4 +2,4 @@
 
 Basil: every morning
 Mint: twice a week
-Thyme: every ten days
+Thyme: every ten days, less in winter.
