@@ -1,5 +1,8 @@
 name: Watering reminder
-on: workflow_dispatch
+on:
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
 jobs:
   remind:
     runs-on: ubuntu-latest
